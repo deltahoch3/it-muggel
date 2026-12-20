@@ -40,31 +40,31 @@
 #pwgen .pwgen-lv2, #pwgen .pwgen-lv3 { background: #2e7d32; }
 #pwgen .pwgen-strength { font-size: 0.75rem; opacity: 0.8; margin-top: 0.2rem; }
 
-/* "Fork me on GitHub"-Band unten rechts */
-.fork-ribbon {
-  position: fixed;
-  right: -3.2rem;
-  bottom: 2.2rem;
-  z-index: 5;
-  width: 13rem;
-  padding: 0.35rem 0;
-  transform: rotate(-45deg);
-  background: var(--md-primary-fg-color);
-  color: var(--md-primary-bg-color) !important;
+/* "Fork me on GitHub" ganz unten auf der Seite (nicht mehr schwebend) */
+.fork-me {
+  text-align: center;
+  padding: 0.8rem 0 1rem;
+  background: var(--md-footer-bg-color--dark);
+}
+.fork-me a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 2rem;
+  border: 1px solid currentColor;
+  color: var(--md-footer-fg-color--light);
   font-size: 0.7rem;
   font-weight: 700;
-  text-align: center;
-  letter-spacing: 0.03em;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
-  border-top: 1px dashed rgba(255, 255, 255, 0.6);
-  border-bottom: 1px dashed rgba(255, 255, 255, 0.6);
-  outline: 2px solid var(--md-primary-fg-color);
 }
-.fork-ribbon:hover { background: var(--md-accent-fg-color); outline-color: var(--md-accent-fg-color); }
-@media screen and (max-width: 44.9375em) {
-  .fork-ribbon { font-size: 0.6rem; width: 11rem; right: -3rem; bottom: 1.6rem; }
-}
-@media print { .fork-ribbon { display: none; } }
+.fork-me a:hover { color: var(--md-accent-fg-color); }
+.fork-me svg { width: 1rem; height: 1rem; }
+@media print { .fork-me { display: none; } }
+
+/* Banner oben auf der Startseite */
+.banner { margin: 0 0 1.5rem; }
+.banner img { width: 100%; height: auto; border-radius: 0.6rem; display: block; }
+.banner figcaption { font-size: 0.65rem; opacity: 0.7; margin-top: 0.3rem; text-align: right; max-width: none; }
 
 /* "Stand: <Datum>" unten auf jeder Seite (Datum der letzten Änderung aus Git) */
 .md-source-file { font-size: 0.75rem; opacity: 0.85; }

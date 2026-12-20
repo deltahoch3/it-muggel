@@ -3,6 +3,11 @@ hide:
   - navigation
 ---
 
+<figure class="banner">
+  <img src="assets/custom/banner.webp" width="1500" height="500" alt="Illustration: a woman sits at a laptop beneath a tangle of letters. A wizard turns the mess into a golden key with a shield.">
+  <figcaption>Illustration: AI-generated with Google Gemini</figcaption>
+</figure>
+
 # Safe Online – Tips for IT Muggles :material-shield-check:
 
 **A security handbook for family and friends, with no jargon.**

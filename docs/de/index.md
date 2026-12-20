@@ -3,6 +3,11 @@ hide:
   - navigation
 ---
 
+<figure class="banner">
+  <img src="assets/custom/banner.webp" width="1500" height="500" alt="Illustration: Eine Frau sitzt verwirrt am Laptop, über ihr ein Knäuel aus Buchstaben. Ein Zauberer verwandelt das Durcheinander in einen goldenen Schlüssel mit Schutzschild.">
+  <figcaption>Illustration: KI-generiert mit Google Gemini</figcaption>
+</figure>
+
 # Sicher im Netz – Tipps für IT-Muggel :material-shield-check:
 
 **Ein Sicherheits-Handbuch für Familie und Freunde, ohne Fachchinesisch.**

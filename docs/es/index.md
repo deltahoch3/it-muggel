@@ -3,6 +3,11 @@ hide:
   - navigation
 ---
 
+<figure class="banner">
+  <img src="assets/custom/banner.webp" width="1500" height="500" alt="Ilustración: una mujer sentada ante un portátil bajo una maraña de letras. Un mago convierte el lío en una llave dorada con un escudo.">
+  <figcaption>Ilustración: generada con IA mediante Google Gemini</figcaption>
+</figure>
+
 # Seguro en Internet – Consejos para muggles de la informática :material-shield-check:
 
 **Un manual de seguridad para familia y amigos, sin tecnicismos.**
