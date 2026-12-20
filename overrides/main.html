@@ -1,6 +1,30 @@
 {% extends "base.html" %}
 
-{% block footer %}
+{% block content %}
+  {{ super() }}
+  {% set lang = config.theme.language %}
+  <div class="admonition tip ask-for-help">
+    {% if lang == "en" %}
+      <p class="admonition-title">Stuck? Something unclear?</p>
+      <p>No problem! Ask friends, your children, grandchildren or acquaintances who know their way
+      around technology. Nobody has to manage everything alone, and asking is nothing to be ashamed of.</p>
+      <p><strong>But:</strong> only accept help from people you <strong>know personally</strong>, never
+      from strangers on the phone or online who suddenly want to "help" you.</p>
+    {% elif lang == "es" %}
+      <p class="admonition-title">¿Te has atascado? ¿Hay algo que no entiendes?</p>
+      <p>¡No pasa nada! Pregunta a amigos, a tus hijos, nietos o conocidos que se manejen con la
+      tecnología. Nadie tiene que saberlo todo, y preguntar no es ninguna vergüenza.</p>
+      <p><strong>Eso sí:</strong> acepta ayuda solo de personas que <strong>conozcas en persona</strong>,
+      nunca de desconocidos por teléfono o por Internet que de repente quieren „ayudarte“.</p>
+    {% else %}
+      <p class="admonition-title">Nicht weitergekommen? Etwas nicht verstanden?</p>
+      <p>Kein Problem! Frag Freunde, deine Kinder, Enkel oder Bekannte, die sich mit Technik auskennen.
+      Niemand muss alles allein können, und Fragen ist keine Schande.</p>
+      <p><strong>Aber:</strong> Hilfe nur von Menschen, die du <strong>persönlich kennst</strong>, niemals
+      von Fremden am Telefon oder im Internet, die dir plötzlich „helfen“ wollen.</p>
+    {% endif %}
+  </div>
+{% endblock %}{% block footer %}
   {{ super() }}
   <div class="fork-me">
     <a href="https://github.com/deltahoch3/sicher-im-netz/fork" target="_blank" rel="noopener">
