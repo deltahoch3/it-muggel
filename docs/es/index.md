@@ -106,9 +106,23 @@ Con unos pocos hábitos ya estarás mejor protegido que la mayoría.
 
     Lo esencial en una página para imprimir y pegar en la nevera.
 
+-   :material-file-pdf-box:{ .lg } **[Lista en PDF](checklist.pdf)**
+
+    Todos los pasos importantes para imprimir y marcar, con números de emergencia para rellenar.
+
 </div>
 
 ---
+
+!!! note "Aviso: privado, sin fines comerciales, sin garantía"
+    - Esta página es un **proyecto privado y sin fines comerciales** para familia y amigos.
+    - **No hay publicidad, ni enlaces de afiliados, ni pagos** de ninguna empresa.
+      Cuando se mencionan productos como Bitwarden, Contraseñas de Apple o Google, es
+      **solo un consejo personal**, sin intención comercial.
+    - Todo está escrito **lo mejor que sabemos**, pero **sin garantía**. La tecnología y las estafas
+      cambian rápido. Si tienes dudas, vale lo que digan el fabricante, tu banco o la policía.
+      Los responsables de las webs enlazadas son sus propietarios.
+    - Esto **no es asesoramiento legal** y no sustituye la ayuda profesional en informática.
 
 !!! quote "¿Por qué „muggles de la informática“? :material-magic-staff:"
     En los libros de *Harry Potter*, a las personas que no saben hacer magia se las llama **muggles**.

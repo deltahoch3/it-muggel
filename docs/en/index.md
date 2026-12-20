@@ -106,9 +106,23 @@ A few good habits already put you ahead of most people.
 
     The essentials on one page to print and stick on the fridge.
 
+-   :material-file-pdf-box:{ .lg } **[Checklist as PDF](checklist.pdf)**
+
+    All the important steps to print and tick off, with emergency numbers to fill in.
+
 </div>
 
 ---
+
+!!! note "Note: private, non-commercial, no guarantee"
+    - This site is a **private, non-commercial project** for family and friends.
+    - There are **no ads, no affiliate links and no payments** from any company.
+      When products such as Bitwarden, Apple Passwords or Google are mentioned, it is
+      **just a personal tip**, with no commercial intent.
+    - Everything is written **to the best of our knowledge**, but **without any guarantee**.
+      Technology and scams change quickly. If in doubt, follow what the manufacturer, your bank or
+      the police say. Linked websites are the responsibility of their operators.
+    - This is **not legal advice** and does not replace professional IT help.
 
 !!! quote "Why \"IT Muggles\"? :material-magic-staff:"
     In the *Harry Potter* books, people who can't do magic are called **Muggles**.

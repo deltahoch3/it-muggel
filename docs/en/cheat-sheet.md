@@ -8,6 +8,8 @@ hide:
 
 *To print: choose **Print** in your browser (Ctrl + P or ⌘ + P).*
 
+[:material-file-pdf-box: Download the tick-off checklist as PDF](checklist.pdf){ .md-button .md-button--primary }
+
 ## :material-alert: Be suspicious immediately when you hear
 
 - "Act **now**, or else …"

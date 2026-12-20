@@ -8,6 +8,8 @@ hide:
 
 *Zum Ausdrucken: im Browser **Drucken** wählen (Strg + P bzw. ⌘ + P).*
 
+[:material-file-pdf-box: Checkliste zum Abhaken als PDF herunterladen](checklist.pdf){ .md-button .md-button--primary }
+
 ## :material-alert: Bei diesen Sätzen sofort misstrauisch werden
 
 - „Handeln Sie **sofort**, sonst …“

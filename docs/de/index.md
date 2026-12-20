@@ -107,9 +107,23 @@ Mit ein paar Gewohnheiten bist du schon besser geschützt als die meisten.
 
     Das Wichtigste auf einer Seite zum Ausdrucken und an den Kühlschrank hängen.
 
+-   :material-file-pdf-box:{ .lg } **[Checkliste als PDF](checklist.pdf)**
+
+    Alle wichtigen Schritte zum Ausdrucken und Abhaken, mit Notfallnummern zum Ausfüllen.
+
 </div>
 
 ---
+
+!!! note "Hinweis: privat, nicht-kommerziell, ohne Gewähr"
+    - Diese Seite ist ein **privates, nicht-kommerzielles Projekt** für Familie und Freunde.
+    - Es gibt **keine Werbung, keine Affiliate-Links und keine Bezahlung** von Herstellern.
+      Wenn hier Produkte wie Bitwarden, Apple Passwörter oder Google genannt werden, ist das
+      **nur ein persönlicher Tipp**, ohne kommerziellen Hintergedanken.
+    - Alle Angaben sind **nach bestem Wissen** zusammengestellt, aber **ohne Gewähr**. Technik und
+      Betrugsmaschen ändern sich schnell. Im Zweifel gilt, was der Hersteller, deine Bank oder die
+      Polizei sagt. Für Inhalte verlinkter Seiten sind deren Betreiber verantwortlich.
+    - Dies ist **keine Rechtsberatung** und ersetzt keine professionelle IT-Hilfe.
 
 !!! quote "Warum eigentlich „IT-Muggel“? :material-magic-staff:"
     In den *Harry Potter*-Büchern heißen alle Menschen, die nicht zaubern können, **Muggel**.

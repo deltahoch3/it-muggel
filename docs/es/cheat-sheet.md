@@ -8,6 +8,8 @@ hide:
 
 *Para imprimir: elige **Imprimir** en el navegador (Ctrl + P o ⌘ + P).*
 
+[:material-file-pdf-box: Descargar la lista para marcar en PDF](checklist.pdf){ .md-button .md-button--primary }
+
 ## :material-alert: Desconfía en cuanto oigas
 
 - „Actúe **ya**, o si no …“
