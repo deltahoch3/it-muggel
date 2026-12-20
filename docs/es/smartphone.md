@@ -54,6 +54,50 @@ Merece una protección especial.
 - Pide a tu operador que **bloquee los servicios de tarificación adicional / de terceros**.
   Así no te pueden colar suscripciones caras en la factura del móvil.
 
+## Vender, regalar o tirar un dispositivo antiguo
+
+Borrar archivos o vaciar la papelera **no basta**. Con programas sencillos a menudo se pueden
+recuperar fotos, chats y contraseñas borrados. Por eso, **restablece el dispositivo por completo
+a los valores de fábrica**.
+
+**Antes:**
+
+1. **Haz una copia de seguridad** ([así se hace](backups.md)), también de los chats de WhatsApp.
+2. **¡Pasa tu app de autenticación!** Si tienes códigos de verificación en una app del móvil antiguo,
+   pásalos primero al nuevo. Si no, te quedarás fuera de tus cuentas.
+3. Configura las apps del banco y de confirmación en el dispositivo nuevo.
+
+**Después, restablece:**
+
+=== "iPhone / iPad"
+
+    **Ajustes → General → Transferir o restablecer el iPhone → Borrar contenidos y ajustes.**
+    Así también se cierra la sesión de tu ID de Apple y se desactiva „Buscar“. Es importante,
+    porque si no, el nuevo dueño no podrá usar el dispositivo.
+
+=== "Android"
+
+    1. **Primero quita tu cuenta de Google:** Ajustes → Cuentas (o Contraseñas y cuentas) → cuenta de Google → Quitar cuenta.
+    2. Después **Ajustes → Sistema → Opciones de recuperación → Borrar todos los datos (restablecer estado de fábrica)**.
+       En Samsung: Ajustes → Administración general → Restablecer → Restablecer valores de fábrica.
+
+=== "PC con Windows"
+
+    **Configuración → Sistema → Recuperación → Restablecer el PC → Quitar todo.**
+    En **„Cambiar configuración“**, activa **„Limpiar datos“**. Tarda más, pero borra a fondo.
+
+=== "Mac"
+
+    **Menú Apple → Ajustes del Sistema → General → Transferir o restablecer → Borrar contenidos y ajustes.**
+
+**Después:**
+
+- [ ] Saca la **tarjeta SIM y la tarjeta de memoria**
+- [ ] Quita el dispositivo de la lista de dispositivos de tu **cuenta de Apple o Google**
+- [ ] Un dispositivo que **ya no arranca** no lo regales sin más: haz que desmonten y destruyan el
+  disco o la memoria, o llévalo a un servicio especializado con certificado de borrado. Recíclalo como
+  residuo electrónico (punto limpio), no en la basura normal.
+
 ## Lista de comprobación
 
 - [ ] PIN seguro + huella/cara

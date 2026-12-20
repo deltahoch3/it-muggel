@@ -54,6 +54,49 @@ Does the flashlight app really need access to your contacts and location? **No.*
 - Ask your carrier to **block premium / third-party billing**. This stops sneaky
   subscriptions being added to your phone bill.
 
+## Selling, giving away or throwing out an old device
+
+Deleting files or emptying the trash **is not enough**. Simple programs can often recover
+deleted photos, chats and passwords. So **reset the device completely to factory settings**.
+
+**Before you start:**
+
+1. **Make a backup** ([here's how](backups.md)), including WhatsApp chats.
+2. **Move your authenticator app!** If you have two-factor codes in an app on the old phone,
+   transfer them to the new device first. Otherwise you'll lock yourself out.
+3. Set up banking apps and approval apps on the new device.
+
+**Then reset:**
+
+=== "iPhone / iPad"
+
+    **Settings → General → Transfer or Reset iPhone → Erase All Content and Settings.**
+    This also signs you out of your Apple ID and turns off "Find My". That matters, because otherwise
+    the new owner can't use the device.
+
+=== "Android"
+
+    1. **Remove your Google account first:** Settings → Accounts (or Passwords & accounts) → Google account → Remove account.
+    2. Then **Settings → System → Reset options → Erase all data (factory reset)**.
+       On Samsung: Settings → General management → Reset → Factory data reset.
+
+=== "Windows PC"
+
+    **Settings → System → Recovery → Reset PC → Remove everything.**
+    Under **"Change settings"**, turn on **"Clean data"**. It takes longer, but erases thoroughly.
+
+=== "Mac"
+
+    **Apple menu → System Settings → General → Transfer or Reset → Erase All Content and Settings.**
+
+**Afterwards:**
+
+- [ ] Remove the **SIM card and memory card**
+- [ ] Remove the device from your **Apple or Google account's** device list
+- [ ] Don't just give away a device that **no longer starts**: have the drive or storage removed and
+  destroyed, or hand it to a specialist with a certificate of erasure. Recycle it as electronic waste,
+  not in household rubbish.
+
 ## Checklist
 
 - [ ] Secure PIN + fingerprint/face

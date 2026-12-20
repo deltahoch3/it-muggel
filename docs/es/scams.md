@@ -80,6 +80,26 @@ llames al número que te dan. En su lugar:
     - Si suena demasiado bien para ser verdad, **no es verdad**.
     - Un romance por Internet que acaba hablando de dinero: **estafa**.
 
+## Archivos adjuntos peligrosos
+
+No solo los enlaces son peligrosos. Los **archivos adjuntos** también pueden contener programas
+maliciosos, por ejemplo ransomware que bloquea todos tus archivos.
+
+**Cebos típicos:** *„Su factura“*, *„Último aviso“*, *„Mi currículum“*, *„Albarán de entrega“*,
+*„Fotos del fin de semana“*. A menudo con un nombre y una empresa reales, porque los datos vienen de una filtración.
+
+!!! danger "Las reglas para los adjuntos"
+    - **¿Adjunto inesperado? No lo abras.** Ni siquiera si conoces al remitente, porque su cuenta
+      puede estar hackeada. Mejor **llámale un momento** y pregunta.
+    - ¿Un documento te pide **„Habilitar contenido“**, **„Habilitar edición“** o **„Habilitar macros“**? → **Ciérralo enseguida.**
+      Un documento inofensivo nunca lo necesita.
+    - **Nunca** abras desde un correo **archivos ZIP** ni archivos que terminen en **`.exe`**, **`.iso`**, **`.img`**, **`.js`** o **`.bat`**.
+    - Un **PDF** también puede llevar un enlace a una web falsa. Para esos enlaces valen las mismas reglas.
+
+!!! tip "Windows: mostrar las extensiones de archivo"
+    Windows oculta las extensiones, así que `Factura.pdf.exe` parece `Factura.pdf`.
+    Para verlas: **Explorador de archivos → Vista → Mostrar → Extensiones de nombre de archivo** (márcalo).
+
 ## Cómo comprobar un enlace sin pulsarlo
 
 - **Ordenador:** pasa el ratón por encima del enlace (¡sin hacer clic!). Abajo a la izquierda aparece la dirección real.

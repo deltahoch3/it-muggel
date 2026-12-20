@@ -24,6 +24,15 @@ Fake shops look like real stores, have **suspiciously low prices**, and the good
 | **PayPal "Friends and family"** | :x: **No** buyer protection. Only for people you really know |
 | **Gift cards, crypto** | :x: Money gone. Anyone who wants paying this way is almost always a scammer |
 
+!!! warning "A bank transfer is like cash"
+    A **bank transfer usually can't be reversed**. Your bank can at most *try* to recall the
+    money, and that rarely works. With **instant transfers**, the money is gone within seconds.
+    A **direct debit**, on the other hand, can often be reversed (in the EU: for 8 weeks).
+
+    In the EU, since October 2025 your bank checks before every transfer whether the **name matches
+    the IBAN** (*Verification of Payee*). **If your bank warns that name and IBAN don't match: cancel!**
+    That's often a sign of fraud.
+
 ## Online marketplaces
 
 Typical tricks on second-hand marketplaces:

@@ -80,6 +80,26 @@ don't call the number given. Instead:
     - If it sounds too good to be true, **it isn't true**.
     - An online romance that turns to money: **scam**.
 
+## Dangerous e-mail attachments
+
+It's not just links. **Attachments** can contain malicious software too, for example
+ransomware that locks all your files.
+
+**Typical bait:** *"Your invoice"*, *"Final reminder"*, *"Job application"*, *"Delivery note"*,
+*"Photos from the weekend"*. Often with a real name and a real company, because the data comes from a leak.
+
+!!! danger "Rules for attachments"
+    - **Unexpected attachment? Don't open it.** Not even if you know the sender, because their
+      account may have been hacked. Better **give them a quick call** and ask.
+    - A document asks you to **"Enable content"**, **"Enable editing"** or **"Enable macros"**? → **Close it immediately.**
+      A harmless document never needs that.
+    - **Never** open **ZIP files** or files ending in **`.exe`**, **`.iso`**, **`.img`**, **`.js`** or **`.bat`** from e-mails.
+    - A **PDF** can contain a link to a fake site too. The same rules apply to links inside it.
+
+!!! tip "Windows: show file extensions"
+    Windows hides file extensions, so `Invoice.pdf.exe` looks like `Invoice.pdf`.
+    To show them: **File Explorer → View → Show → File name extensions** (tick it).
+
 ## How to check a link without clicking it
 
 - **Computer:** hover your mouse over the link (don't click!). The real address appears in the bottom left.

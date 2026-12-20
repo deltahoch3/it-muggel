@@ -29,6 +29,15 @@ kommt nie an.
 | **PayPal „Freunde und Familie“** | :x: **Kein** Käuferschutz, nur für Menschen, die du wirklich kennst |
 | **Gutscheinkarten, Krypto** | :x: Geld weg. Wer so bezahlt werden will, ist fast immer ein Betrüger |
 
+!!! warning "Eine Überweisung ist wie Bargeld"
+    Eine **Überweisung lässt sich meist nicht zurückholen**. Die Bank kann höchstens *versuchen*,
+    das Geld zurückzurufen, und das klappt selten. Bei **Echtzeit-Überweisungen** ist das Geld
+    in Sekunden weg. Eine **Lastschrift** dagegen kannst du **8 Wochen lang** zurückgeben.
+
+    Seit Oktober 2025 prüft deine Bank vor jeder Überweisung, ob der **Name zur IBAN passt**
+    (*Empfängerüberprüfung*). **Warnt die Bank, dass Name und IBAN nicht zusammenpassen: abbrechen!**
+    Das ist oft ein Zeichen für Betrug.
+
 ## Kleinanzeigen
 
 Typische Maschen auf Kleinanzeigen-Plattformen:

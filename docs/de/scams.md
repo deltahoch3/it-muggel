@@ -83,6 +83,27 @@ ruf nicht die angegebene Nummer an. Stattdessen:
     - Wenn es zu gut klingt, um wahr zu sein, **ist es nicht wahr**.
     - Wer im Internet eine Romanze beginnt und dann über Geld spricht: **Betrug**.
 
+## Gefährliche E-Mail-Anhänge
+
+Nicht nur Links sind gefährlich. Auch **Anhänge** können Schadprogramme enthalten, zum Beispiel
+Erpressungs-Trojaner, die alle deine Dateien verschlüsseln.
+
+**Typische Köder:** *„Ihre Rechnung“*, *„Letzte Mahnung“*, *„Ihre Bewerbung“*, *„Paket-Lieferschein“*,
+*„Fotos vom Wochenende“*. Oft mit echtem Namen und echter Firma, weil die Daten aus einem Leck stammen.
+
+!!! danger "Die Regeln für Anhänge"
+    - **Unerwarteter Anhang? Nicht öffnen.** Auch nicht, wenn der Absender bekannt ist, denn dessen
+      Konto kann gehackt sein. Lieber **kurz anrufen** und nachfragen.
+    - Ein Dokument verlangt **„Inhalt aktivieren“**, **„Bearbeitung aktivieren“** oder **„Makros aktivieren“**? → **Sofort schließen.**
+      Ein harmloses Dokument braucht das nie.
+    - **ZIP-Dateien** und Dateien, die auf **`.exe`**, **`.iso`**, **`.img`**, **`.js`** oder **`.bat`** enden,
+      **niemals** aus E-Mails öffnen.
+    - Auch ein **PDF** kann einen Link zu einer Fälschung enthalten. Für Links darin gelten dieselben Regeln.
+
+!!! tip "Windows: Dateiendungen sichtbar machen"
+    Windows versteckt Dateiendungen. Dann sieht `Rechnung.pdf.exe` aus wie `Rechnung.pdf`.
+    So machst du sie sichtbar: **Datei-Explorer → Ansicht → Anzeigen → Dateinamenerweiterungen** anhaken.
+
 ## So prüfst du einen Link, ohne darauf zu klicken
 
 - **Computer:** Maus über den Link halten (nicht klicken!). Unten links erscheint die echte Adresse.

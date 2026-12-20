@@ -26,6 +26,16 @@ producto nunca llega.
 | **PayPal „Amigos y familiares“** | :x: **Sin** protección del comprador. Solo para gente que conoces de verdad |
 | **Tarjetas regalo, criptomonedas** | :x: Dinero perdido. Quien quiere cobrar así casi siempre es un estafador |
 
+!!! warning "Una transferencia es como dinero en efectivo"
+    Una **transferencia casi nunca se puede recuperar**. Como mucho, el banco puede *intentar*
+    recuperar el dinero, y rara vez funciona. Con las **transferencias inmediatas** y **Bizum**, el
+    dinero desaparece en segundos. Un **recibo domiciliado**, en cambio, se puede devolver
+    (en la UE: durante 8 semanas).
+
+    En la UE, desde octubre de 2025 tu banco comprueba antes de cada transferencia si el **nombre
+    coincide con el IBAN** (*verificación del beneficiario*). **Si el banco avisa de que el nombre y
+    el IBAN no coinciden: ¡cancela!** Suele ser señal de estafa.
+
 ## Webs de segunda mano
 
 Trucos típicos en webs de compraventa:
