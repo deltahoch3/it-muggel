@@ -29,6 +29,7 @@ theme:
 nav:
   - Home: index.md
   - Emergency – what now?: emergency.md
+  - Am I affected?: am-i-affected.md
   - The basics:
       - Passwords: passwords.md
       - Password managers – comparison & switching: password-managers.md

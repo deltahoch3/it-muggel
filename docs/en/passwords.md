@@ -114,7 +114,7 @@ When a site asks "Create a passkey?", go ahead and say **yes**.
 Check whether your e-mail address appears in a known data breach:
 
 - [Have I Been Pwned](https://haveibeenpwned.com)
-- [HPI Identity Leak Checker](https://sec.hpi.de/ilc/?lang=en) (Hasso Plattner Institute)
+- [HPI Identity Leak Checker](https://ilc.hpi.de/) (Hasso Plattner Institute)
 
 A hit is no reason to panic. It just means: **change the password for that account**, and
 everywhere else you used it.

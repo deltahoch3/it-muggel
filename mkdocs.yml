@@ -67,6 +67,7 @@ extra:
 nav:
   - Start: index.md
   - Notfall – Was tun?: emergency.md
+  - Bin ich betroffen?: am-i-affected.md
   - Die Grundlagen:
       - Passwörter: passwords.md
       - Passwort-Manager – Vergleich & Umzug: password-managers.md

@@ -9,7 +9,7 @@ ZENSICAL="${ZENSICAL:-zensical}"
 rm -rf site
 for cfg in mkdocs.yml mkdocs.en.yml mkdocs.es.yml; do
   echo "==> $cfg"
-  "$ZENSICAL" build --strict -f "$cfg"
+  "$ZENSICAL" build --clean --strict -f "$cfg"
 done
 
 if [[ "${1:-}" == "serve" ]]; then

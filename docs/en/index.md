@@ -41,8 +41,7 @@ A few good habits already put you ahead of most people.
 
     1. **Change your e-mail password** to one you use **nowhere else**. [How?](passwords.md)
     2. **Turn on two-factor protection** for your e-mail account. [How?](two-factor.md)
-    3. **Check** whether your address is already part of a leak:
-       [Have I Been Pwned](https://haveibeenpwned.com).
+    3. **Check** whether your address is already part of a leak: [**Am I affected?**](am-i-affected.md)
 
 !!! danger "Did something just happen?"
     Clicked a strange link, typed in a password or gave someone access to your computer?
@@ -62,6 +61,10 @@ A few good habits already put you ahead of most people.
 ## Topics
 
 <div class="grid cards" markdown>
+
+-   :material-account-search:{ .lg } **[Am I affected?](am-i-affected.md)**
+
+    Check whether your data is part of a leak, and what to do then.
 
 -   :material-key-variant:{ .lg } **[Passwords](passwords.md)**
 

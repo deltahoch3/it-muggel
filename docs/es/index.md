@@ -41,8 +41,7 @@ Con unos pocos hábitos ya estarás mejor protegido que la mayoría.
 
     1. **Cambia la contraseña de tu correo** por una que **no uses en ningún otro sitio**. [¿Cómo?](passwords.md)
     2. **Activa la verificación en dos pasos** en tu cuenta de correo. [¿Cómo?](two-factor.md)
-    3. **Comprueba** si tu dirección ya aparece en alguna filtración:
-       [Have I Been Pwned](https://haveibeenpwned.com).
+    3. **Comprueba** si tu dirección ya aparece en alguna filtración: [**¿Me ha afectado?**](am-i-affected.md)
 
 !!! danger "¿Acaba de pasarte algo?"
     ¿Has pulsado un enlace raro, has escrito una contraseña o le has dado a alguien acceso a tu ordenador?
@@ -62,6 +61,10 @@ Con unos pocos hábitos ya estarás mejor protegido que la mayoría.
 ## Temas
 
 <div class="grid cards" markdown>
+
+-   :material-account-search:{ .lg } **[¿Me ha afectado?](am-i-affected.md)**
+
+    Comprueba si tus datos están en una filtración, y qué hacer entonces.
 
 -   :material-key-variant:{ .lg } **[Contraseñas](passwords.md)**
 

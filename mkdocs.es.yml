@@ -29,6 +29,7 @@ theme:
 nav:
   - Inicio: index.md
   - Emergencia – ¿qué hago?: emergency.md
+  - ¿Me ha afectado?: am-i-affected.md
   - Lo básico:
       - Contraseñas: passwords.md
       - Gestores de contraseñas – comparativa y cambio: password-managers.md

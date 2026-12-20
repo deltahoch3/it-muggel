@@ -41,8 +41,7 @@ Mit ein paar Gewohnheiten bist du schon besser geschützt als die meisten.
 
     1. **E-Mail-Passwort ändern** auf eines, das du **nirgendwo sonst** benutzt. [Wie?](passwords.md)
     2. **Zwei-Faktor-Schutz** fürs E-Mail-Konto einschalten. [Wie?](two-factor.md)
-    3. **Prüfen**, ob deine Adresse schon in einem Leck steckt:
-       [HPI Identity Leak Checker](https://sec.hpi.de/ilc/) oder [Have I Been Pwned](https://haveibeenpwned.com).
+    3. **Prüfen**, ob deine Adresse schon in einem Leck steckt: [**Bin ich betroffen?**](am-i-affected.md)
 
 !!! danger "Gerade etwas passiert?"
     Du hast auf einen komischen Link geklickt, ein Passwort eingegeben oder jemandem Zugriff
@@ -63,6 +62,10 @@ Mit ein paar Gewohnheiten bist du schon besser geschützt als die meisten.
 ## Themen
 
 <div class="grid cards" markdown>
+
+-   :material-account-search:{ .lg } **[Bin ich betroffen?](am-i-affected.md)**
+
+    Prüfen, ob deine Daten in einem Datenleck stecken, und was dann zu tun ist.
 
 -   :material-key-variant:{ .lg } **[Passwörter](passwords.md)**
 

@@ -115,7 +115,7 @@ Wenn eine Seite fragt „Passkey erstellen?“, sag ruhig **Ja**.
 Auf diesen Seiten kannst du prüfen, ob deine E-Mail-Adresse in einem bekannten Datenleck vorkommt:
 
 - [Have I Been Pwned](https://haveibeenpwned.com) (englisch)
-- [HPI Identity Leak Checker](https://sec.hpi.de/ilc/) (deutsch, Hasso-Plattner-Institut)
+- [HPI Identity Leak Checker](https://ilc.hpi.de/) (deutsch, Hasso-Plattner-Institut)
 
 Ein Treffer ist kein Grund zur Panik. Er heißt nur: **Das Passwort für dieses Konto ändern**,
 und überall dort, wo du es auch verwendet hast.
