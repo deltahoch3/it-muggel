@@ -1,0 +1,2 @@
+# Nur für tools/make_checklist.py (PDF-Checkliste)
+reportlab>=4.3

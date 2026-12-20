@@ -4,7 +4,10 @@
 #   ./build.sh serve    -> bauen und unter http://127.0.0.1:8000/it-muggel/ anzeigen
 set -euo pipefail
 cd "$(dirname "$0")"
-ZENSICAL="${ZENSICAL:-zensical}"
+# Zensical: zuerst die Projekt-Umgebung (.venv), sonst das global installierte
+if [[ -z "${ZENSICAL:-}" ]]; then
+  if [[ -x .venv/bin/zensical ]]; then ZENSICAL=.venv/bin/zensical; else ZENSICAL=zensical; fi
+fi
 
 rm -rf site
 for cfg in mkdocs.yml mkdocs.en.yml mkdocs.es.yml; do

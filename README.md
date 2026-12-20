@@ -26,8 +26,8 @@ Das **„Stand“-Datum** unten auf jeder Seite kommt automatisch aus der Git-Hi
 
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-ZENSICAL=.venv/bin/zensical ./build.sh serve
+.venv/bin/pip install -r requirements.txt -r requirements-tools.txt
+./build.sh serve
 ```
 
 Dann http://127.0.0.1:8000/it-muggel/ öffnen. Nach Änderungen `./build.sh serve` neu starten.
@@ -35,3 +35,8 @@ Dann http://127.0.0.1:8000/it-muggel/ öffnen. Nach Änderungen `./build.sh serv
 ## Veröffentlichen
 
 Jeder Push auf `main` baut die Seite automatisch (`.github/workflows/deploy.yml`).
+
+## Für Mitwirkende und KI-Agenten
+
+- [`CLAUDE.md`](CLAUDE.md): Arbeitsregeln, Aufbau, Befehle, Stolperfallen
+- [`FAHRPLAN.md`](FAHRPLAN.md): aktueller Stand, Entscheidungen, offene Aufgaben
