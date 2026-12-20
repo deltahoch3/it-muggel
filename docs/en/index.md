@@ -12,7 +12,7 @@ hide:
     **Contributors**
 
     - [deltahoch3](https://github.com/deltahoch3): idea, content & maintenance
-    - [Jojo](https://github.com/Randalix): naming, the term "IT Muggle" comes from Jojo :material-magic-staff:
+    - [Randalix](https://github.com/Randalix): naming, the term "IT Muggle" comes from Randalix :material-magic-staff:
 
     **Credits**
 

@@ -12,7 +12,7 @@ hide:
     **Mitwirkende**
 
     - [deltahoch3](https://github.com/deltahoch3): Idee, Inhalte & Betreuung
-    - [Jojo](https://github.com/Randalix): Namensgebung, der Begriff „IT-Muggel“ stammt von Jojo :material-magic-staff:
+    - [Randalix](https://github.com/Randalix): Namensgebung, der Begriff „IT-Muggel“ stammt von Randalix :material-magic-staff:
 
     **Credits**
 

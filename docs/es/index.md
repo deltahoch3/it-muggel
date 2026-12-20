@@ -12,7 +12,7 @@ hide:
     **Colaboradores**
 
     - [deltahoch3](https://github.com/deltahoch3): idea, contenidos y mantenimiento
-    - [Jojo](https://github.com/Randalix): el nombre, el término „muggles de la informática“ ("IT-Muggel") es idea de Jojo :material-magic-staff:
+    - [Randalix](https://github.com/Randalix): el nombre, el término „muggles de la informática“ ("IT-Muggel") es idea de Randalix :material-magic-staff:
 
     **Créditos**
 
