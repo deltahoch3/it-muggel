@@ -1,0 +1,41 @@
+/* Etwas größere Schrift – angenehmer zum Lesen */
+.md-typeset { font-size: 0.9rem; line-height: 1.7; }
+.md-typeset h1 { font-weight: 700; }
+
+/* Große, gut klickbare Kacheln auf der Startseite */
+.md-typeset .grid.cards > ul > li { border-radius: 0.6rem; }
+
+/* Spickzettel druckfreundlich */
+@media print {
+  .md-header, .md-tabs, .md-sidebar, .md-footer, .md-source { display: none !important; }
+  .md-content { margin: 0 !important; }
+  .md-typeset { font-size: 11pt; }
+}
+
+/* Passwort-Generator */
+#pwgen {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.6rem;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+#pwgen .pwgen-output {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: var(--md-code-font-family);
+  font-size: 1.1rem;
+  padding: 0.6rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.4rem;
+  background: var(--md-code-bg-color);
+  color: var(--md-code-fg-color);
+}
+#pwgen .pwgen-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-top: 0.8rem; }
+#pwgen .pwgen-row input[type=range] { flex: 1; min-width: 8rem; }
+#pwgen .md-button { margin: 0; cursor: pointer; }
+#pwgen .pwgen-meter { height: 0.4rem; background: var(--md-default-fg-color--lightest); border-radius: 0.2rem; margin-top: 0.6rem; overflow: hidden; }
+#pwgen .pwgen-meter span { display: block; height: 100%; transition: width 0.2s; }
+#pwgen .pwgen-lv0 { background: #d32f2f; }
+#pwgen .pwgen-lv1 { background: #f9a825; }
+#pwgen .pwgen-lv2, #pwgen .pwgen-lv3 { background: #2e7d32; }
+#pwgen .pwgen-strength { font-size: 0.75rem; opacity: 0.8; margin-top: 0.2rem; }
