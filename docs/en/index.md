@@ -8,6 +8,22 @@ hide:
   <figcaption>Illustration: AI-generated with Google Gemini</figcaption>
 </figure>
 
+??? info "Contributors & thanks :material-heart:"
+    **Contributors**
+
+    - [deltahoch3](https://github.com/deltahoch3): idea, content & maintenance
+
+    **Credits**
+
+    - :material-palette: Illustration: AI-generated with [Google Gemini](https://gemini.google.com)
+    - :material-robot-happy: Texts, translations & technology: created with help from [Claude](https://claude.ai), an AI by Anthropic
+    - :material-hammer-wrench: Built with [Zensical](https://zensical.org) (open source)
+    - :material-book-open-variant: Sources include Germany's [BSI](https://www.bsi.bund.de) and the [Verbraucherzentrale NRW](https://www.verbraucherzentrale.nrw/node/113439) consumer advice centre
+
+    **Thank you** to everyone who reads this, asks questions and shares the site with family and
+    friends. Found a mistake or have an idea? Let us know, or
+    [contribute on GitHub](https://github.com/deltahoch3/sicher-im-netz).
+
 # Safe Online – Tips for IT Muggles :material-shield-check:
 
 **A security handbook for family and friends, with no jargon.**
