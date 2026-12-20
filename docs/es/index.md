@@ -12,6 +12,7 @@ hide:
     **Colaboradores**
 
     - [deltahoch3](https://github.com/deltahoch3): idea, contenidos y mantenimiento
+    - Jojo: el nombre, el término „muggles de la informática“ ("IT-Muggel") es idea de Jojo :material-magic-staff:
 
     **Créditos**
 

@@ -12,6 +12,7 @@ hide:
     **Contributors**
 
     - [deltahoch3](https://github.com/deltahoch3): idea, content & maintenance
+    - Jojo: naming, the term "IT Muggle" comes from Jojo :material-magic-staff:
 
     **Credits**
 
