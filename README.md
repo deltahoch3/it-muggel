@@ -1,27 +1,37 @@
 # Sicher im Netz – Tipps für IT-Muggel
 
 Ein dreisprachiges (DE/EN/ES) Sicherheits-Handbuch für Familie und Freunde – gebaut mit
-[MkDocs Material](https://squidfunk.github.io/mkdocs-material/) und veröffentlicht über GitHub Pages.
+[Zensical](https://zensical.org) (Nachfolger von Material for MkDocs) und veröffentlicht über GitHub Pages:
+**https://deltahoch3.github.io/sicher-im-netz/**
 
-## Inhalte bearbeiten
+## Aufbau
 
-- Deutsche Seiten: `docs/de/*.md`
-- Englische Seiten: `docs/en/*.md`, spanische Seiten: `docs/es/*.md` (gleiche Dateinamen wie auf Deutsch)
-- Menü und Seitentitel: `mkdocs.yml` (`nav` + `nav_translations`)
+| Was | Wo |
+|---|---|
+| Deutsche Seiten (Standard) | `docs/de/*.md`, Einstellungen in `mkdocs.yml` |
+| Englische Seiten | `docs/en/*.md`, Einstellungen in `mkdocs.en.yml` |
+| Spanische Seiten | `docs/es/*.md`, Einstellungen in `mkdocs.es.yml` |
+| Gemeinsame CSS/JS (Passwort-Generator, Sprachumschalter) | `overrides/assets/custom/` |
+| „Fork me on GitHub“-Band | `overrides/main.html` |
 
-Neue Seite: Datei in **allen drei** Ordnern anlegen, in `nav` eintragen und den Titel bei jeder Sprache in `nav_translations` übersetzen.
+Jede Sprache ist ein eigener Build. `mkdocs.en.yml` und `mkdocs.es.yml` erben über `INHERIT`
+alles aus `mkdocs.yml` und überschreiben nur Sprache, Titel, Ordner und Menü.
+
+**Neue Seite:** Datei mit gleichem Namen in `docs/de`, `docs/en` und `docs/es` anlegen und in
+allen drei Configs unter `nav` eintragen.
+
+Das **„Stand“-Datum** unten auf jeder Seite kommt automatisch aus der Git-Historie.
 
 ## Lokal ansehen
 
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-.venv/bin/mkdocs serve
+ZENSICAL=.venv/bin/zensical ./build.sh serve
 ```
 
-Dann http://127.0.0.1:8000 öffnen. Änderungen erscheinen sofort.
+Dann http://127.0.0.1:8000/sicher-im-netz/ öffnen. Nach Änderungen `./build.sh serve` neu starten.
 
 ## Veröffentlichen
 
 Jeder Push auf `main` baut die Seite automatisch (`.github/workflows/deploy.yml`).
-Einmalig im Repo einstellen: **Settings → Pages → Source: GitHub Actions**.

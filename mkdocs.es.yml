@@ -1,0 +1,46 @@
+# Versión en español – hereda todo de mkdocs.yml
+INHERIT: mkdocs.yml
+
+site_name: Seguro en Internet – Consejos para muggles de la informática
+site_description: Un manual de seguridad para familia y amigos, sin tecnicismos.
+site_url: https://deltahoch3.github.io/sicher-im-netz/es/
+
+docs_dir: docs/es
+site_dir: site/es
+
+theme:
+  language: es
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+
+nav:
+  - Inicio: index.md
+  - Emergencia – ¿qué hago?: emergency.md
+  - Lo básico:
+      - Contraseñas: passwords.md
+      - Gestores de contraseñas – comparativa y cambio: password-managers.md
+      - Verificación en dos pasos: two-factor.md
+      - Reconocer estafas: scams.md
+      - Actualizaciones: updates.md
+      - Copias de seguridad: backups.md
+  - En el día a día:
+      - Compras y banca: shopping-banking.md
+      - Smartphone: smartphone.md
+      - Wi-Fi y router: home-network.md
+      - Privacidad: privacy.md
+  - Chuleta: cheat-sheet.md
+
+copyright: Escrito con ❤️ para familia y amigos.

@@ -1,15 +1,27 @@
+# Gebaut mit Zensical (https://zensical.org), dem Nachfolger von Material for MkDocs.
+#
+# Diese Datei ist die deutsche Seite UND die gemeinsame Basis.
+# Englisch (mkdocs.en.yml) und Spanisch (mkdocs.es.yml) erben alles von hier
+# und überschreiben nur Sprache, Titel, Ordner und Menü.
+
 site_name: Sicher im Netz – Tipps für IT-Muggel
 site_description: Ein Sicherheits-Handbuch für Familie und Freunde – ohne Fachchinesisch.
 site_url: https://deltahoch3.github.io/sicher-im-netz/
 
-docs_dir: docs
+docs_dir: docs/de
+site_dir: site
+
+repo_url: https://github.com/deltahoch3/sicher-im-netz
+repo_name: deltahoch3/sicher-im-netz
+edit_uri: ""
 
 theme:
   name: material
+  custom_dir: overrides
   language: de
   icon:
     logo: material/shield-check
-  favicon: assets/favicon.svg
+  favicon: assets/custom/favicon.svg
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -34,57 +46,23 @@ theme:
 
 plugins:
   - search
-  - i18n:
-      docs_structure: folder
-      reconfigure_material: true
-      reconfigure_search: true
-      languages:
-        - locale: de
-          name: Deutsch
-          default: true
-          build: true
-        - locale: en
-          name: English
-          build: true
-          site_name: Safe Online – Tips for IT Muggles
-          site_description: A security handbook for family and friends – no jargon.
-          nav_translations:
-            Start: Home
-            Die Grundlagen: The basics
-            Passwörter: Passwords
-            Passwort-Manager – Vergleich & Umzug: Password managers – comparison & switching
-            Zwei-Faktor-Schutz: Two-factor protection
-            Betrug erkennen: Spotting scams
-            Updates: Updates
-            Datensicherung: Backups
-            Im Alltag: Everyday life
-            Einkaufen & Banking: Shopping & banking
-            Smartphone: Smartphone
-            WLAN & Router: Wi-Fi & router
-            Privatsphäre: Privacy
-            Notfall – Was tun?: Emergency – what now?
-            Spickzettel: Cheat sheet
-        - locale: es
-          name: Español
-          build: true
-          site_name: Seguro en Internet – Consejos para muggles de la informática
-          site_description: Un manual de seguridad para familia y amigos, sin tecnicismos.
-          nav_translations:
-            Start: Inicio
-            Die Grundlagen: Lo básico
-            Passwörter: Contraseñas
-            Passwort-Manager – Vergleich & Umzug: Gestores de contraseñas – comparativa y cambio
-            Zwei-Faktor-Schutz: Verificación en dos pasos
-            Betrug erkennen: Reconocer estafas
-            Updates: Actualizaciones
-            Datensicherung: Copias de seguridad
-            Im Alltag: En el día a día
-            Einkaufen & Banking: Compras y banca
-            Smartphone: Smartphone
-            WLAN & Router: Wi-Fi y router
-            Privatsphäre: Privacidad
-            Notfall – Was tun?: Emergencia – ¿qué hago?
-            Spickzettel: Chuleta
+  # "Stand"-Datum jeder Seite aus der Git-Historie
+  - git-revision-date-localized:
+      type: date
+      fallback_to_build_date: true
+
+# Sprachumschalter oben rechts (jede Sprache ist ein eigener Build)
+extra:
+  alternate:
+    - name: Deutsch
+      link: /sicher-im-netz/
+      lang: de
+    - name: English
+      link: /sicher-im-netz/en/
+      lang: en
+    - name: Español
+      link: /sicher-im-netz/es/
+      lang: es
 
 nav:
   - Start: index.md
@@ -117,13 +95,15 @@ markdown_extensions:
   - pymdownx.tasklist:
       custom_checkbox: true
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
 
+# Gemeinsame Dateien liegen in overrides/assets/custom/ (für alle Sprachen)
 extra_javascript:
-  - assets/pwgen.js
+  - assets/custom/pwgen.js
+  - assets/custom/lang-switch.js
 
 extra_css:
-  - assets/extra.css
+  - assets/custom/extra.css
 
 copyright: Mit ❤️ für Familie & Freunde geschrieben.

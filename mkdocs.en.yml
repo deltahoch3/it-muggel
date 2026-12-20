@@ -1,0 +1,46 @@
+# English version – inherits everything from mkdocs.yml
+INHERIT: mkdocs.yml
+
+site_name: Safe Online – Tips for IT Muggles
+site_description: A security handbook for family and friends – no jargon.
+site_url: https://deltahoch3.github.io/sicher-im-netz/en/
+
+docs_dir: docs/en
+site_dir: site/en
+
+theme:
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+
+nav:
+  - Home: index.md
+  - Emergency – what now?: emergency.md
+  - The basics:
+      - Passwords: passwords.md
+      - Password managers – comparison & switching: password-managers.md
+      - Two-factor protection: two-factor.md
+      - Spotting scams: scams.md
+      - Updates: updates.md
+      - Backups: backups.md
+  - Everyday life:
+      - Shopping & banking: shopping-banking.md
+      - Smartphone: smartphone.md
+      - Wi-Fi & router: home-network.md
+      - Privacy: privacy.md
+  - Cheat sheet: cheat-sheet.md
+
+copyright: Written with ❤️ for family & friends.
