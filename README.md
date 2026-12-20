@@ -1,8 +1,8 @@
-# Sicher im Netz – Tipps für IT-Muggel
+# IT-Muggel – Sicher im Netz
 
 Ein dreisprachiges (DE/EN/ES) Sicherheits-Handbuch für Familie und Freunde – gebaut mit
 [Zensical](https://zensical.org) (Nachfolger von Material for MkDocs) und veröffentlicht über GitHub Pages:
-**https://deltahoch3.github.io/sicher-im-netz/**
+**https://deltahoch3.github.io/it-muggel/**
 
 ## Aufbau
 
@@ -30,7 +30,7 @@ python3 -m venv .venv
 ZENSICAL=.venv/bin/zensical ./build.sh serve
 ```
 
-Dann http://127.0.0.1:8000/sicher-im-netz/ öffnen. Nach Änderungen `./build.sh serve` neu starten.
+Dann http://127.0.0.1:8000/it-muggel/ öffnen. Nach Änderungen `./build.sh serve` neu starten.
 
 ## Veröffentlichen
 

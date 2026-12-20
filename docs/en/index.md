@@ -23,9 +23,9 @@ hide:
 
     **Thank you** to everyone who reads this, asks questions and shares the site with family and
     friends. Found a mistake or have an idea? Let us know, or
-    [contribute on GitHub](https://github.com/deltahoch3/sicher-im-netz).
+    [contribute on GitHub](https://github.com/deltahoch3/it-muggel).
 
-# Safe Online – Tips for IT Muggles :material-shield-check:
+# IT Muggles – Staying Safe Online :material-shield-check:
 
 **A security handbook for family and friends, with no jargon.**
 
@@ -123,6 +123,7 @@ A few good habits already put you ahead of most people.
       Technology and scams change quickly. If in doubt, follow what the manufacturer, your bank or
       the police say. Linked websites are the responsibility of their operators.
     - This is **not legal advice** and does not replace professional IT help.
+    - An **independent private project**, not affiliated with the association *Deutschland sicher im Netz e.V.*, any authority or the companies mentioned.
 
 !!! quote "Why \"IT Muggles\"? :material-magic-staff:"
     In the *Harry Potter* books, people who can't do magic are called **Muggles**.

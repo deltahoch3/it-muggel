@@ -23,9 +23,9 @@ hide:
 
     **Gracias** a todas las personas que leen esto, hacen preguntas y comparten la página con su
     familia y amigos. ¿Has encontrado un error o tienes una idea? Avísanos o
-    [colabora en GitHub](https://github.com/deltahoch3/sicher-im-netz).
+    [colabora en GitHub](https://github.com/deltahoch3/it-muggel).
 
-# Seguro en Internet – Consejos para muggles de la informática :material-shield-check:
+# Muggles de la informática – Seguridad en Internet :material-shield-check:
 
 **Un manual de seguridad para familia y amigos, sin tecnicismos.**
 
@@ -123,6 +123,7 @@ Con unos pocos hábitos ya estarás mejor protegido que la mayoría.
       cambian rápido. Si tienes dudas, vale lo que digan el fabricante, tu banco o la policía.
       Los responsables de las webs enlazadas son sus propietarios.
     - Esto **no es asesoramiento legal** y no sustituye la ayuda profesional en informática.
+    - Es un **proyecto privado e independiente**, sin relación con la asociación *Deutschland sicher im Netz e.V.*, con ninguna autoridad ni con las empresas mencionadas.
 
 !!! quote "¿Por qué „muggles de la informática“? :material-magic-staff:"
     En los libros de *Harry Potter*, a las personas que no saben hacer magia se las llama **muggles**.

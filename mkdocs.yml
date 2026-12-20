@@ -4,15 +4,15 @@
 # Englisch (mkdocs.en.yml) und Spanisch (mkdocs.es.yml) erben alles von hier
 # und überschreiben nur Sprache, Titel, Ordner und Menü.
 
-site_name: Sicher im Netz – Tipps für IT-Muggel
+site_name: IT-Muggel – Sicher im Netz
 site_description: Ein Sicherheits-Handbuch für Familie und Freunde – ohne Fachchinesisch.
-site_url: https://deltahoch3.github.io/sicher-im-netz/
+site_url: https://deltahoch3.github.io/it-muggel/
 
 docs_dir: docs/de
 site_dir: site
 
-repo_url: https://github.com/deltahoch3/sicher-im-netz
-repo_name: deltahoch3/sicher-im-netz
+repo_url: https://github.com/deltahoch3/it-muggel
+repo_name: deltahoch3/it-muggel
 edit_uri: ""
 
 theme:
@@ -55,13 +55,13 @@ plugins:
 extra:
   alternate:
     - name: Deutsch
-      link: /sicher-im-netz/
+      link: /it-muggel/
       lang: de
     - name: English
-      link: /sicher-im-netz/en/
+      link: /it-muggel/en/
       lang: en
     - name: Español
-      link: /sicher-im-netz/es/
+      link: /it-muggel/es/
       lang: es
 
 nav:
@@ -107,4 +107,4 @@ extra_javascript:
 extra_css:
   - assets/custom/extra.css
 
-copyright: Mit ❤️ für Familie & Freunde geschrieben · Private, nicht-kommerzielle Seite · Keine Werbung, keine Affiliate-Links · Alle Angaben ohne Gewähr
+copyright: Mit ❤️ für Familie & Freunde geschrieben · Private, nicht-kommerzielle Seite · Keine Werbung, keine Affiliate-Links · Alle Angaben ohne Gewähr · Unabhängiges Privatprojekt, nicht verbunden mit Deutschland sicher im Netz e.V. oder Behörden

@@ -1,9 +1,9 @@
 # English version – inherits everything from mkdocs.yml
 INHERIT: mkdocs.yml
 
-site_name: Safe Online – Tips for IT Muggles
+site_name: IT Muggles – Staying Safe Online
 site_description: A security handbook for family and friends – no jargon.
-site_url: https://deltahoch3.github.io/sicher-im-netz/en/
+site_url: https://deltahoch3.github.io/it-muggel/en/
 
 docs_dir: docs/en
 site_dir: site/en
@@ -44,4 +44,4 @@ nav:
       - Privacy: privacy.md
   - Cheat sheet: cheat-sheet.md
 
-copyright: Written with ❤️ for family & friends · Private, non-commercial site · No ads, no affiliate links · No guarantee for any information
+copyright: Written with ❤️ for family & friends · Private, non-commercial site · No ads, no affiliate links · No guarantee for any information · Independent private project, not affiliated with Deutschland sicher im Netz e.V. or any authority

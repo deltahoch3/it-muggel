@@ -1,9 +1,9 @@
 # Versión en español – hereda todo de mkdocs.yml
 INHERIT: mkdocs.yml
 
-site_name: Seguro en Internet – Consejos para muggles de la informática
+site_name: Muggles de la informática – Seguridad en Internet
 site_description: Un manual de seguridad para familia y amigos, sin tecnicismos.
-site_url: https://deltahoch3.github.io/sicher-im-netz/es/
+site_url: https://deltahoch3.github.io/it-muggel/es/
 
 docs_dir: docs/es
 site_dir: site/es
@@ -44,4 +44,4 @@ nav:
       - Privacidad: privacy.md
   - Chuleta: cheat-sheet.md
 
-copyright: Escrito con ❤️ para familia y amigos · Página privada y sin fines comerciales · Sin publicidad ni enlaces de afiliados · Sin garantía sobre la información
+copyright: Escrito con ❤️ para familia y amigos · Página privada y sin fines comerciales · Sin publicidad ni enlaces de afiliados · Sin garantía sobre la información · Proyecto privado e independiente, sin relación con Deutschland sicher im Netz e.V. ni con ninguna autoridad

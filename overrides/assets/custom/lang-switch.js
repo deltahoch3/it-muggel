@@ -3,7 +3,7 @@
  *
  * Jede Sprache ist ein eigener Build (/, /en/, /es/) mit denselben Dateinamen.
  * Dieses Skript ändert die Links im Sprachumschalter so, dass z. B. von
- * /sicher-im-netz/passwords/ auf /sicher-im-netz/en/passwords/ gewechselt wird
+ * /it-muggel/passwords/ auf /it-muggel/en/passwords/ gewechselt wird
  * statt auf die englische Startseite.
  */
 (function () {

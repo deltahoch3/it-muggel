@@ -32,7 +32,7 @@ TEAL_LIGHT = colors.HexColor("#e0f2f1")
 AMBER_LIGHT = colors.HexColor("#fff8e1")
 RED_LIGHT = colors.HexColor("#ffebee")
 GREY = colors.HexColor("#555555")
-BASE_URL = "https://deltahoch3.github.io/sicher-im-netz/"
+BASE_URL = "https://deltahoch3.github.io/it-muggel/"
 
 S_TITLE = ParagraphStyle("t", fontName="Noto-Bold", fontSize=19, leading=23, textColor=colors.white)
 S_SUB = ParagraphStyle("s", fontName="Noto", fontSize=10, leading=13, textColor=colors.white)
@@ -133,7 +133,7 @@ CONTENT = {
             "warning": "Hier bitte KEINE Passwörter, PINs oder Codes aufschreiben!",
         },
         "url": BASE_URL,
-        "title": "Sicher im Netz – Checkliste zum Abhaken",
+        "title": "IT-Muggel – Checkliste zum Abhaken",
         "sub": "Die wichtigsten Schritte für IT-Muggel. Einfach von oben nach unten durchgehen.",
         "qr": "Alle Anleitungen:",
         "sections": [
@@ -179,7 +179,7 @@ CONTENT = {
         "emergency": "<b>Im Notfall</b><br/>"
                      "Karten & Online-Banking sperren: <b>116 116</b>  ·  Polizei: <b>110</b><br/>"
                      "Meine Ansprechperson: _______________________________",
-        "footer": "Sicher im Netz – Tipps für IT-Muggel · Stand: Dezember 2026 · privat & nicht-kommerziell · alle Angaben ohne Gewähr",
+        "footer": "IT-Muggel – Sicher im Netz · Stand: Dezember 2026 · privat & nicht-kommerziell · alle Angaben ohne Gewähr",
     },
     "en": {
         "notes": {
@@ -196,7 +196,7 @@ CONTENT = {
             "warning": "Do NOT write any passwords, PINs or codes here!",
         },
         "url": BASE_URL + "en/",
-        "title": "Safe Online – Checklist",
+        "title": "IT Muggles – Checklist",
         "sub": "The most important steps for IT Muggles. Just work through it from top to bottom.",
         "qr": "All guides:",
         "sections": [
@@ -242,7 +242,7 @@ CONTENT = {
         "emergency": "<b>In an emergency</b><br/>"
                      "Block cards & online banking: _______________  ·  Police: _______________<br/>"
                      "My contact person: _______________________________",
-        "footer": "Safe Online – Tips for IT Muggles · Updated: December 2026 · private & non-commercial · no guarantee",
+        "footer": "IT Muggles – Staying Safe Online · Updated: December 2026 · private & non-commercial · no guarantee",
     },
     "es": {
         "notes": {
@@ -259,7 +259,7 @@ CONTENT = {
             "warning": "¡NO apuntes aquí contraseñas, PIN ni códigos!",
         },
         "url": BASE_URL + "es/",
-        "title": "Seguro en Internet – Lista para marcar",
+        "title": "Muggles de la informática – Lista para marcar",
         "sub": "Los pasos más importantes para muggles de la informática. Ve de arriba abajo.",
         "qr": "Todas las guías:",
         "sections": [
@@ -305,7 +305,7 @@ CONTENT = {
         "emergency": "<b>En caso de emergencia</b><br/>"
                      "Emergencias: <b>112</b>  ·  Ayuda en ciberseguridad (España): <b>017</b><br/>"
                      "Bloquear tarjetas (mi banco): ______________  ·  Mi persona de contacto: ______________",
-        "footer": "Seguro en Internet · Actualizado: diciembre de 2026 · privado y sin fines comerciales · sin garantía",
+        "footer": "Muggles de la informática · Actualizado: diciembre de 2026 · privado y sin fines comerciales · sin garantía",
     },
 }
 

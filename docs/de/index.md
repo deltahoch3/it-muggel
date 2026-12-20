@@ -23,9 +23,9 @@ hide:
 
     **Danke** an alle, die hier mitlesen, Fragen stellen und die Seite an Familie und Freunde
     weitergeben. Du hast einen Fehler gefunden oder eine Idee? Sag Bescheid oder
-    [mach auf GitHub mit](https://github.com/deltahoch3/sicher-im-netz).
+    [mach auf GitHub mit](https://github.com/deltahoch3/it-muggel).
 
-# Sicher im Netz – Tipps für IT-Muggel :material-shield-check:
+# IT-Muggel – Sicher im Netz :material-shield-check:
 
 **Ein Sicherheits-Handbuch für Familie und Freunde, ohne Fachchinesisch.**
 
@@ -124,6 +124,7 @@ Mit ein paar Gewohnheiten bist du schon besser geschützt als die meisten.
       Betrugsmaschen ändern sich schnell. Im Zweifel gilt, was der Hersteller, deine Bank oder die
       Polizei sagt. Für Inhalte verlinkter Seiten sind deren Betreiber verantwortlich.
     - Dies ist **keine Rechtsberatung** und ersetzt keine professionelle IT-Hilfe.
+    - Ein **unabhängiges Privatprojekt**, nicht verbunden mit dem Verein *Deutschland sicher im Netz e.V.*, mit Behörden oder mit den genannten Firmen.
 
 !!! quote "Warum eigentlich „IT-Muggel“? :material-magic-staff:"
     In den *Harry Potter*-Büchern heißen alle Menschen, die nicht zaubern können, **Muggel**.
